@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — ميقات | Privacy Policy — Miqat</title>
+  <style>
+    :root {
+      --green:      #1B5E20;
+      --green-light:#2E7D32;
+      --gold:       #F9A825;
+      --bg:         #F9F7F2;
+      --card:       #FFFFFF;
+      --text:       #1A1A1A;
+      --muted:      #6B6B6B;
+      --border:     #E5E0D8;
+      --radius:     16px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', 'Cairo', Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, var(--green) 0%, var(--green-light) 100%);
+      color: #fff;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+    header .logo {
+      font-size: 2.4rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+    header .logo span { color: var(--gold); }
+    header p {
+      font-size: 1rem;
+      opacity: 0.85;
+      max-width: 520px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 0.8rem;
+      margin-top: 14px;
+    }
+
+    /* ── Layout ── */
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    /* ── Lang toggle ── */
+    .lang-bar {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 36px;
+    }
+    .lang-btn {
+      padding: 8px 24px;
+      border-radius: 20px;
+      border: 2px solid var(--green);
+      background: transparent;
+      color: var(--green);
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all .2s;
+    }
+    .lang-btn.active, .lang-btn:hover {
+      background: var(--green);
+      color: #fff;
+    }
+
+    /* ── Sections ── */
+    .lang-section { display: none; }
+    .lang-section.visible { display: block; }
+
+    /* ── Card ── */
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+    }
+    .card h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--green);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .card h2 .icon {
+      width: 34px; height: 34px;
+      background: rgba(27,94,32,0.08);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem; flex-shrink: 0;
+    }
+    .card p { color: #333; margin-bottom: 10px; }
+    .card p:last-child { margin-bottom: 0; }
+    .card ul {
+      padding-right: 20px;
+      color: #333;
+    }
+    html[lang="en"] .card ul { padding-right: 0; padding-left: 20px; }
+    .card ul li { margin-bottom: 8px; }
+    .highlight {
+      background: rgba(27,94,32,0.06);
+      border-right: 3px solid var(--green);
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-size: 0.95rem;
+      color: var(--green-light);
+      font-weight: 600;
+      margin-top: 10px;
+    }
+    html[lang="en"] .highlight { border-right: none; border-left: 3px solid var(--green); }
+
+    /* ── Contact ── */
+    .contact-card {
+      background: linear-gradient(135deg, var(--green) 0%, var(--green-light) 100%);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      color: #fff;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .contact-card h2 { color: var(--gold); font-size: 1.15rem; margin-bottom: 12px; }
+    .contact-card a {
+      color: #fff;
+      text-decoration: underline;
+      word-break: break-all;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .card { padding: 20px 18px; }
+      header { padding: 36px 20px 30px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🕌 <span>ميقات</span> · Miqat</div>
+  <p>تطبيق إسلامي شامل — Islamic All-in-One App</p>
+  <div class="badge">سياسة الخصوصية · Privacy Policy</div>
+</header>
+
+<main>
+
+  <!-- Lang Toggle -->
+  <div class="lang-bar">
+    <button class="lang-btn active" onclick="showLang('ar')">العربية</button>
+    <button class="lang-btn" onclick="showLang('en')">English</button>
+  </div>
+
+  <!-- ═══════════ ARABIC ═══════════ -->
+  <div class="lang-section visible" id="section-ar">
+
+    <div class="card">
+      <h2><span class="icon">📋</span> مقدمة</h2>
+      <p>نرحب بك في تطبيق <strong>ميقات</strong>. نحن نحترم خصوصيتك ونلتزم بحماية بياناتك الشخصية.</p>
+      <p>توضّح هذه السياسة ما نجمعه من بيانات، وكيف نستخدمها، وحقوقك كمستخدم.</p>
+      <div class="highlight">آخر تحديث: يونيو 2026</div>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">📍</span> البيانات التي نجمعها</h2>
+      <ul>
+        <li><strong>الموقع الجغرافي:</strong> نستخدمه لحساب مواقيت الصلاة الدقيقة واتجاه القبلة لمنطقتك فقط. لا يُرسَل لأي خادم.</li>
+        <li><strong>بيانات الاستخدام:</strong> إحصاءات مجهولة الهوية عبر Firebase Analytics (عدد الجلسات، الشاشات المُستخدَمة) لتحسين التطبيق.</li>
+        <li><strong>لا نجمع:</strong> الاسم، البريد الإلكتروني، رقم الهاتف، أو أي بيانات تعريفية شخصية.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">💾</span> تخزين البيانات</h2>
+      <p>جميع بيانات التطبيق (إعداداتك، تقدم القراءة، الأذكار، المفضلة) تُحفظ <strong>محلياً على جهازك فقط</strong> ولا تُرفع لأي خادم.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">🔔</span> الإشعارات</h2>
+      <p>إذا فعّلت إشعارات الأذان، يحسب التطبيق مواقيت الصلاة محلياً ويجدول الإشعارات على جهازك مباشرةً دون الحاجة لإنترنت أو خوادم خارجية.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">🤝</span> مشاركة البيانات مع أطراف ثالثة</h2>
+      <p><strong>لا نبيع ولا نشارك بياناتك الشخصية</strong> مع أي طرف ثالث. الخدمات المستخدمة في التطبيق:</p>
+      <ul>
+        <li><strong>Firebase Analytics (Google):</strong> إحصاءات مجهولة فقط — <a href="https://firebase.google.com/support/privacy" target="_blank">سياسة Google</a></li>
+        <li><strong>بث إذاعة القرآن:</strong> عند الاستماع، يتصل التطبيق بخادم البث مباشرةً (عنوان IP فقط).</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">👶</span> خصوصية الأطفال</h2>
+      <p>التطبيق مناسب لجميع الأعمار. لا نجمع أي بيانات من الأطفال دون سن 13 عاماً.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">🔄</span> التحديثات</h2>
+      <p>قد نحدّث هذه السياسة من وقت لآخر. سيُعلَم المستخدمون بأي تغيير جوهري عبر تحديث التطبيق.</p>
+    </div>
+
+    <div class="contact-card">
+      <h2>تواصل معنا</h2>
+      <p>لأي استفسار بخصوص الخصوصية:</p>
+      <p><a href="mailto:atefelsaid3@gmail.com">atefelsaid3@gmail.com</a></p>
+    </div>
+
+  </div><!-- /ar -->
+
+  <!-- ═══════════ ENGLISH ═══════════ -->
+  <div class="lang-section" id="section-en" style="direction:ltr; text-align:left;">
+
+    <div class="card">
+      <h2><span class="icon">📋</span> Introduction</h2>
+      <p>Welcome to <strong>Miqat</strong>. We respect your privacy and are committed to protecting your personal data.</p>
+      <p>This policy explains what data we collect, how we use it, and your rights as a user.</p>
+      <div class="highlight" style="border-left:3px solid #2E7D32; border-right:none;">Last updated: June 2026</div>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">📍</span> Data We Collect</h2>
+      <ul style="padding-left:20px; padding-right:0;">
+        <li><strong>Location:</strong> Used solely to calculate accurate prayer times and Qibla direction for your area. Never sent to any server.</li>
+        <li><strong>Usage data:</strong> Anonymous statistics via Firebase Analytics (session count, screens visited) to improve the app.</li>
+        <li><strong>We do NOT collect:</strong> name, email, phone number, or any personally identifiable information.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">💾</span> Data Storage</h2>
+      <p>All app data (settings, reading progress, azkar, bookmarks) is stored <strong>locally on your device only</strong> and is never uploaded to any server.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">🔔</span> Notifications</h2>
+      <p>If you enable adhan notifications, the app calculates prayer times locally and schedules notifications directly on your device — no internet or external servers required.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">🤝</span> Third-Party Sharing</h2>
+      <p><strong>We do not sell or share your personal data</strong> with any third party. Services used in the app:</p>
+      <ul style="padding-left:20px; padding-right:0;">
+        <li><strong>Firebase Analytics (Google):</strong> Anonymous statistics only — <a href="https://firebase.google.com/support/privacy" target="_blank">Google's Privacy Policy</a></li>
+        <li><strong>Quran Radio streaming:</strong> When listening, the app connects directly to the streaming server (IP address only).</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">👶</span> Children's Privacy</h2>
+      <p>The app is suitable for all ages. We do not knowingly collect data from children under 13.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">🔄</span> Updates</h2>
+      <p>We may update this policy from time to time. Users will be notified of any significant changes via an app update.</p>
+    </div>
+
+    <div class="contact-card">
+      <h2 style="color:#F9A825;">Contact Us</h2>
+      <p>For any privacy-related inquiries:</p>
+      <p><a href="mailto:atefelsaid3@gmail.com">atefelsaid3@gmail.com</a></p>
+    </div>
+
+  </div><!-- /en -->
+
+</main>
+
+<footer>
+  &copy; 2026 Miqat · Blushbird · All rights reserved
+</footer>
+
+<script>
+  function showLang(lang) {
+    document.querySelectorAll('.lang-section').forEach(s => s.classList.remove('visible'));
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('section-' + lang).classList.add('visible');
+    event.target.classList.add('active');
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  }
+</script>
+
+</body>
+</html>
